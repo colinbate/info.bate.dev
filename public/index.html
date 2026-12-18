@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>info.bate.dev — Screen, viewport and IP address</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="info.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="mark.svg" alt="" width="40" height="40">
+      <h1>info.bate.dev</h1>
+      <button id="refresh">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8.2 8.2 0 1 0-.5 6M20 4v6h-6"/></svg>
+        Refresh
+      </button>
+    </header>
+    <noscript>Enable JavaScript to see your device information.</noscript>
+    <dl></dl>
+    <details>
+      <summary>Connection and browser details</summary>
+      <dl></dl>
+    </details>
+    <footer>
+      <span id="updated"></span>
+      <button id="all" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>
+        <span>Copy all</span>
+      </button>
+    </footer>
+    <div role="status"></div>
+  </main>
+</body>
+</html>

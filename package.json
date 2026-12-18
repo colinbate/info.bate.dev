@@ -1,0 +1,12 @@
+{
+  "name": "info-bate-dev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "cf build"
+  },
+  "devDependencies": {
+    "cf": "1.2.0",
+    "wrangler": "4.176.0"
+  }
+}
